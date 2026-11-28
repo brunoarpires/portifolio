@@ -189,7 +189,7 @@
   "projects": [
     {
       "id": 1,
-      "title": "Controle de Finanças",
+      "title": "Minhas Finanças",
       "subcategory": "Pessoais",
       "type": "Projeto pessoal",
       "description": "App para organizar o dinheiro da casa: ver quanto entra e sai, o saldo de todo o período no Início, definir um orçamento por categoria e lançar gastos a partir de notas e comprovantes — inclusive do Google Wallet, dos apps dos bancos e da via do cliente da maquininha. Funciona no celular e no computador, instala na tela inicial como um aplicativo e continua funcionando mesmo sem internet. Pode ficar só neste aparelho ou ser compartilhado com a família — e há também um perfil separado para a empresa.",
@@ -211,29 +211,29 @@
       "gallery": [
         {
           "src": "/projetos/financas-inicio.webp",
-          "alt": "Tela inicial do Controle de Finanças com saldo do mês, gastos por categoria e evolução de seis meses.",
+          "alt": "Tela inicial do Minhas Finanças com saldo do mês, gastos por categoria e evolução de seis meses.",
           "label": "Início"
         },
         {
           "src": "/projetos/financas-lancamentos.webp",
-          "alt": "Lista de lançamentos do Controle de Finanças, com filtros por categoria e tipo.",
+          "alt": "Lista de lançamentos do Minhas Finanças, com filtros por categoria e tipo.",
           "label": "Lançamentos"
         },
         {
           "src": "/projetos/financas-leitor-nota.webp",
-          "alt": "Leitor de nota fiscal (NFC-e) do Controle de Finanças, com a foto da nota e os dados conferidos.",
+          "alt": "Leitor de nota fiscal (NFC-e) do Minhas Finanças, com a foto da nota e os dados conferidos.",
           "label": "Leitor de NFC-e"
         },
         {
           "src": "/projetos/financas-orcamento.webp",
-          "alt": "Tela de orçamento mensal por categoria do Controle de Finanças, com barras de progresso.",
+          "alt": "Tela de orçamento mensal por categoria do Minhas Finanças, com barras de progresso.",
           "label": "Orçamento"
         }
       ]
     },
     {
       "id": 2,
-      "title": "Planner Pessoal",
+      "title": "Planner Diário",
       "subcategory": "Pessoais",
       "type": "Projeto pessoal",
       "description": "App para planejar o dia em família: tarefas, checklist, rotinas que se repetem, pontuação e ranking do mês. Cada pessoa tem o próprio login e escolhe quando o dia começa e termina. Dá para compartilhar atividades, receber lembretes no celular e sincronizar nos dois sentidos com o Google Agenda. Funciona no celular e no computador e instala na tela inicial como um aplicativo. Para carregar e gravar as atividades é preciso estar conectado.",
@@ -255,17 +255,17 @@
       "gallery": [
         {
           "src": "/projetos/planner-dia.webp",
-          "alt": "Tela do dia no Planner Pessoal, com checklist, pontos e atividades da Família Silva (dados fictícios).",
+          "alt": "Tela do dia no Planner Diário, com checklist, pontos e atividades da Família Silva (dados fictícios).",
           "label": "Dia e checklist"
         },
         {
           "src": "/projetos/planner-recorrencia.webp",
-          "alt": "Formulário de nova atividade no Planner Pessoal, com repetição diária e término sem fim.",
+          "alt": "Formulário de nova atividade no Planner Diário, com repetição diária e término sem fim.",
           "label": "Recorrência"
         },
         {
           "src": "/projetos/planner-ranking.webp",
-          "alt": "Ranking mensal da família no Planner Pessoal, com pontos por pessoa e por categoria.",
+          "alt": "Ranking mensal da família no Planner Diário, com pontos por pessoa e por categoria.",
           "label": "Ranking do mês"
         }
       ]
