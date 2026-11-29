@@ -211,23 +211,28 @@
       "gallery": [
         {
           "src": "/projetos/financas-inicio.webp",
-          "alt": "Tela inicial do Minhas Finanças com saldo do mês, gastos por categoria e evolução de seis meses.",
+          "alt": "Tela inicial do Minhas Finanças com o saldo total de todo o período, o saldo do mês, gastos por categoria e a evolução de seis meses (dados fictícios).",
           "label": "Início"
         },
         {
           "src": "/projetos/financas-lancamentos.webp",
-          "alt": "Lista de lançamentos do Minhas Finanças, com filtros por categoria e tipo.",
+          "alt": "Lista de lançamentos do Minhas Finanças, com filtros por categoria e tipo (dados fictícios).",
           "label": "Lançamentos"
         },
         {
           "src": "/projetos/financas-leitor-nota.webp",
-          "alt": "Leitor de nota fiscal (NFC-e) do Minhas Finanças, com a foto da nota e os dados conferidos.",
+          "alt": "Leitor de nota fiscal (NFC-e) do Minhas Finanças, com a foto da nota e os dados conferidos (Supermercado Exemplo, dados fictícios).",
           "label": "Leitor de NFC-e"
         },
         {
           "src": "/projetos/financas-orcamento.webp",
-          "alt": "Tela de orçamento mensal por categoria do Minhas Finanças, com barras de progresso.",
+          "alt": "Tela de orçamento mensal por categoria do Minhas Finanças, com barras de progresso (dados fictícios).",
           "label": "Orçamento"
+        },
+        {
+          "src": "/projetos/financas-novo-lancamento.webp",
+          "alt": "Formulário de novo lançamento do Minhas Finanças, com valor, descrição e categoria (Padaria Pão Quente, dados fictícios).",
+          "label": "Novo lançamento"
         }
       ]
     },
@@ -256,18 +261,28 @@
       "gallery": [
         {
           "src": "/projetos/planner-dia.webp",
-          "alt": "Tela do dia no Planner Diário, com checklist, pontos e atividades da Família Silva (dados fictícios).",
+          "alt": "Tela do dia no Planner Diário, com checklist, pontos, motivos de feito ou não feita e a aba Avisos. Família Silva (dados fictícios).",
           "label": "Dia e checklist"
         },
         {
           "src": "/projetos/planner-recorrencia.webp",
-          "alt": "Formulário de nova atividade no Planner Diário, com repetição diária e término sem fim.",
+          "alt": "Formulário de nova atividade no Planner Diário, com repetição diária e término sem fim (dados fictícios).",
           "label": "Recorrência"
         },
         {
           "src": "/projetos/planner-ranking.webp",
-          "alt": "Ranking mensal da família no Planner Diário, com pontos por pessoa e por categoria.",
+          "alt": "Ranking mensal da família no Planner Diário, com pontos por pessoa e por categoria. Família Silva (dados fictícios).",
           "label": "Ranking do mês"
+        },
+        {
+          "src": "/projetos/planner-avisos.webp",
+          "alt": "Aba Avisos do Planner Diário, com um checklist de dia anterior ainda em aberto (dados fictícios).",
+          "label": "Avisos"
+        },
+        {
+          "src": "/projetos/planner-motivo.webp",
+          "alt": "Modal para indicar como foi a atividade no Planner Diário: fiz bem, com esforço, com atraso, com ajuda ou parcialmente (dados fictícios).",
+          "label": "Como foi a atividade"
         }
       ]
     }
