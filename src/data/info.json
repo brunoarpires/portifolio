@@ -233,6 +233,21 @@
           "src": "/projetos/financas-novo-lancamento.webp",
           "alt": "Formulário de novo lançamento do Minhas Finanças, com valor, descrição e categoria (Padaria Pão Quente, dados fictícios).",
           "label": "Novo lançamento"
+        },
+        {
+          "src": "/projetos/financas-comprovante.webp",
+          "alt": "Revisão de um comprovante do Google Wallet no Minhas Finanças: Farmácia Bairro Exemplo, R$ 37,40 (dados fictícios).",
+          "label": "Comprovante do Wallet"
+        },
+        {
+          "src": "/projetos/financas-familia.webp",
+          "alt": "Início do Minhas Finanças no modo família, com filtro por pessoa, saldo do VR - Ticket e alertas de orçamento. Família Silva (dados fictícios).",
+          "label": "Modo família"
+        },
+        {
+          "src": "/projetos/financas-planilha.webp",
+          "alt": "Importação de planilha no Minhas Finanças, com o mapeamento das colunas de um extrato de exemplo (dados fictícios).",
+          "label": "Importar planilha"
         }
       ]
     },
@@ -283,6 +298,21 @@
           "src": "/projetos/planner-motivo.webp",
           "alt": "Modal para indicar como foi a atividade no Planner Diário: fiz bem, com esforço, com atraso, com ajuda ou parcialmente (dados fictícios).",
           "label": "Como foi a atividade"
+        },
+        {
+          "src": "/projetos/planner-nao-feito.webp",
+          "alt": "Modal para indicar por que a atividade não foi realizada no Planner Diário: esqueci, sem disposição, faltou tempo, imprevisto ou mudou o plano (dados fictícios).",
+          "label": "Por que não foi realizada"
+        },
+        {
+          "src": "/projetos/planner-compartilhada.webp",
+          "alt": "Edição de uma atividade compartilhada no Planner Diário, com os participantes Alex e Maria. Família Silva (dados fictícios).",
+          "label": "Atividade compartilhada"
+        },
+        {
+          "src": "/projetos/planner-ajustes.webp",
+          "alt": "Ajustes do Planner Diário, com o perfil Meu dia e a opção de conectar o Google Agenda (ainda não conectado; dados fictícios).",
+          "label": "Ajustes e Google Agenda"
         }
       ]
     }
