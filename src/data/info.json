@@ -212,42 +212,98 @@
         {
           "src": "/projetos/financas-inicio.webp",
           "alt": "Tela inicial do Minhas Finanças com o saldo total de todo o período, o saldo do mês, gastos por categoria e a evolução de seis meses (dados fictícios).",
-          "label": "Início"
+          "label": "Início",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/financas-lancamentos.webp",
           "alt": "Lista de lançamentos do Minhas Finanças, com filtros por categoria e tipo (dados fictícios).",
-          "label": "Lançamentos"
+          "label": "Lançamentos",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/financas-leitor-nota.webp",
           "alt": "Leitor de nota fiscal (NFC-e) do Minhas Finanças, com a foto da nota e os dados conferidos (Supermercado Exemplo, dados fictícios).",
-          "label": "Leitor de NFC-e"
+          "label": "Leitor de NFC-e",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/financas-orcamento.webp",
           "alt": "Tela de orçamento mensal por categoria do Minhas Finanças, com barras de progresso (dados fictícios).",
-          "label": "Orçamento"
+          "label": "Orçamento",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/financas-novo-lancamento.webp",
           "alt": "Formulário de novo lançamento do Minhas Finanças, com valor, descrição e categoria (Padaria Pão Quente, dados fictícios).",
-          "label": "Novo lançamento"
+          "label": "Novo lançamento",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/financas-comprovante.webp",
           "alt": "Revisão de um comprovante do Google Wallet no Minhas Finanças: Farmácia Bairro Exemplo, R$ 37,40 (dados fictícios).",
-          "label": "Comprovante do Wallet"
+          "label": "Comprovante do Wallet",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/financas-familia.webp",
           "alt": "Início do Minhas Finanças no modo família, com filtro por pessoa, saldo do VR - Ticket e alertas de orçamento. Família Silva (dados fictícios).",
-          "label": "Modo família"
+          "label": "Modo família",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/financas-planilha.webp",
           "alt": "Importação de planilha no Minhas Finanças, com o mapeamento das colunas de um extrato de exemplo (dados fictícios).",
-          "label": "Importar planilha"
+          "label": "Importar planilha",
+          "layout": "desktop"
+        },
+        {
+          "src": "/projetos/financas-inicio-mobile.webp",
+          "alt": "Tela inicial do Minhas Finanças no celular, com o saldo total de todo o período, o saldo do mês, gastos por categoria e a evolução de seis meses (dados fictícios).",
+          "label": "Início",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/financas-lancamentos-mobile.webp",
+          "alt": "Lista de lançamentos do Minhas Finanças no celular, com filtros por categoria e tipo (dados fictícios).",
+          "label": "Lançamentos",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/financas-leitor-nota-mobile.webp",
+          "alt": "Leitor de nota fiscal (NFC-e) do Minhas Finanças no celular, com a foto da nota e os dados conferidos (Supermercado Exemplo, dados fictícios).",
+          "label": "Leitor de NFC-e",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/financas-orcamento-mobile.webp",
+          "alt": "Tela de orçamento mensal por categoria do Minhas Finanças no celular, com barras de progresso (dados fictícios).",
+          "label": "Orçamento",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/financas-novo-lancamento-mobile.webp",
+          "alt": "Formulário de novo lançamento do Minhas Finanças no celular, com valor, descrição e categoria (Padaria Pão Quente, dados fictícios).",
+          "label": "Novo lançamento",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/financas-comprovante-mobile.webp",
+          "alt": "Revisão de um comprovante do Google Wallet no Minhas Finanças no celular: Farmácia Bairro Exemplo, R$ 37,40 (dados fictícios).",
+          "label": "Comprovante do Wallet",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/financas-familia-mobile.webp",
+          "alt": "Início do Minhas Finanças no celular em modo família, com filtro por pessoa, saldo do VR - Ticket e alertas de orçamento. Família Silva (dados fictícios).",
+          "label": "Modo família",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/financas-planilha-mobile.webp",
+          "alt": "Importação de planilha no Minhas Finanças no celular, com o mapeamento das colunas de um extrato de exemplo (dados fictícios).",
+          "label": "Importar planilha",
+          "layout": "mobile"
         }
       ]
     },
@@ -277,42 +333,98 @@
         {
           "src": "/projetos/planner-dia.webp",
           "alt": "Tela do dia no Planner Diário, com checklist, pontos, motivos de feito ou não feita e a aba Avisos. Família Silva (dados fictícios).",
-          "label": "Dia e checklist"
+          "label": "Dia e checklist",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/planner-recorrencia.webp",
           "alt": "Formulário de nova atividade no Planner Diário, com repetição diária e término sem fim (dados fictícios).",
-          "label": "Recorrência"
+          "label": "Recorrência",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/planner-ranking.webp",
           "alt": "Ranking mensal da família no Planner Diário, com pontos por pessoa e por categoria. Família Silva (dados fictícios).",
-          "label": "Ranking do mês"
+          "label": "Ranking do mês",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/planner-avisos.webp",
           "alt": "Aba Avisos do Planner Diário, com um checklist de dia anterior ainda em aberto (dados fictícios).",
-          "label": "Avisos"
+          "label": "Avisos",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/planner-motivo.webp",
           "alt": "Modal para indicar como foi a atividade no Planner Diário: fiz bem, com esforço, com atraso, com ajuda ou parcialmente (dados fictícios).",
-          "label": "Como foi a atividade"
+          "label": "Como foi a atividade",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/planner-nao-feito.webp",
           "alt": "Modal para indicar por que a atividade não foi realizada no Planner Diário: esqueci, sem disposição, faltou tempo, imprevisto ou mudou o plano (dados fictícios).",
-          "label": "Por que não foi realizada"
+          "label": "Por que não foi realizada",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/planner-compartilhada.webp",
           "alt": "Edição de uma atividade compartilhada no Planner Diário, com os participantes Alex e Maria. Família Silva (dados fictícios).",
-          "label": "Atividade compartilhada"
+          "label": "Atividade compartilhada",
+          "layout": "desktop"
         },
         {
           "src": "/projetos/planner-ajustes.webp",
           "alt": "Ajustes do Planner Diário, com o perfil Meu dia e a opção de conectar o Google Agenda (ainda não conectado; dados fictícios).",
-          "label": "Ajustes e Google Agenda"
+          "label": "Ajustes e Google Agenda",
+          "layout": "desktop"
+        },
+        {
+          "src": "/projetos/planner-dia-mobile.webp",
+          "alt": "Tela do dia no Planner Diário no celular, com checklist, pontos, motivos de feito ou não feita e a aba Avisos. Família Silva (dados fictícios).",
+          "label": "Dia e checklist",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/planner-recorrencia-mobile.webp",
+          "alt": "Formulário de nova atividade no Planner Diário no celular, com repetição diária e término sem fim (dados fictícios).",
+          "label": "Recorrência",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/planner-ranking-mobile.webp",
+          "alt": "Ranking mensal da família no Planner Diário no celular, com pontos por pessoa e por categoria. Família Silva (dados fictícios).",
+          "label": "Ranking do mês",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/planner-avisos-mobile.webp",
+          "alt": "Aba Avisos do Planner Diário no celular, com um checklist de dia anterior ainda em aberto (dados fictícios).",
+          "label": "Avisos",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/planner-motivo-mobile.webp",
+          "alt": "Modal para indicar como foi a atividade no Planner Diário no celular: fiz bem, com esforço, com atraso, com ajuda ou parcialmente (dados fictícios).",
+          "label": "Como foi a atividade",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/planner-nao-feito-mobile.webp",
+          "alt": "Modal para indicar por que a atividade não foi realizada no Planner Diário no celular: esqueci, sem disposição, faltou tempo, imprevisto ou mudou o plano (dados fictícios).",
+          "label": "Por que não foi realizada",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/planner-compartilhada-mobile.webp",
+          "alt": "Edição de uma atividade compartilhada no Planner Diário no celular, com os participantes Alex e Maria. Família Silva (dados fictícios).",
+          "label": "Atividade compartilhada",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/planner-ajustes-mobile.webp",
+          "alt": "Ajustes do Planner Diário no celular, com o perfil Meu dia e a opção de conectar o Google Agenda (ainda não conectado; dados fictícios).",
+          "label": "Ajustes e Google Agenda",
+          "layout": "mobile"
         }
       ]
     }

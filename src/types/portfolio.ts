@@ -37,10 +37,14 @@ export interface Course {
   status: string;
 }
 
+export type ProjectImageLayout = 'desktop' | 'mobile';
+
 export interface ProjectImage {
   src: string;
   alt: string;
   label?: string;
+  /** Apresentação no carrossel. Padrão: desktop. */
+  layout?: ProjectImageLayout;
 }
 
 export interface ProjectSubcategory {
