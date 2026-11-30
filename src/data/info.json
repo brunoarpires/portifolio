@@ -192,10 +192,11 @@
       "title": "Minhas Finanças",
       "subcategory": "Pessoais",
       "type": "Projeto pessoal",
-      "description": "App para organizar o dinheiro da casa: ver quanto entra e sai, o saldo de todo o período no Início, definir um orçamento por categoria e lançar gastos a partir de notas e comprovantes — inclusive do Google Wallet, dos apps dos bancos e da via do cliente da maquininha. Funciona no celular e no computador, instala na tela inicial como um aplicativo e continua funcionando mesmo sem internet. Pode ficar só neste aparelho ou ser compartilhado com a família — e há também um perfil separado para a empresa.",
+      "description": "App para organizar o dinheiro da casa: ver quanto entra e sai, o saldo de todo o período no Início, definir um orçamento por categoria e lançar gastos e receitas a partir de notas e comprovantes — inclusive do Google Wallet, dos apps dos bancos e da via da maquininha. Funciona no celular e no computador, instala na tela inicial como um aplicativo e continua funcionando mesmo sem internet. Pode ficar só neste aparelho ou ser compartilhado com a família — e há também um perfil separado para a empresa.",
       "highlights": [
-        "PWA de gestão financeira (v1.3.0): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com persistência local em Dexie (IndexedDB). No modo família/empresa, Auth, Postgres com RLS e Storage ficam no Supabase; as Functions /api/nfce e /api/ocr rodam na Vercel.",
-        "Instalável pelo navegador (vite-plugin-pwa, atualização automática). Continua usável offline; no modo nuvem uma fila no Dexie sincroniza ao reconectar (offline-first)."
+        "PWA de gestão financeira (v1.4.0): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com persistência local em Dexie (IndexedDB). No modo família/empresa, Auth, Postgres com RLS e Storage ficam no Supabase; as Functions /api/nfce e /api/ocr rodam na Vercel.",
+        "Instalável pelo navegador (vite-plugin-pwa, atualização automática). Continua usável offline; no modo nuvem uma fila no Dexie sincroniza ao reconectar (offline-first).",
+        "O leitor de foto (NFC-e, Google Wallet, comprovantes de banco e maquininha) também vale para receita: aberto em + Receita o tipo não vira despesa; Pix e TED recebidos e a via do estabelecimento entram como receita."
       ],
       "tags": [
         "React",
@@ -246,6 +247,12 @@
           "layout": "desktop"
         },
         {
+          "src": "/projetos/financas-leitor-receita.webp",
+          "alt": "Revisão de uma transferência recebida no app de finanças, já marcada como receita.",
+          "label": "Leitor de receita",
+          "layout": "desktop"
+        },
+        {
           "src": "/projetos/financas-familia.webp",
           "alt": "Início do Minhas Finanças no modo família, com filtro por pessoa, saldo do VR - Ticket e alertas de orçamento. Família Silva (dados fictícios).",
           "label": "Modo família",
@@ -291,6 +298,12 @@
           "src": "/projetos/financas-comprovante-mobile.webp",
           "alt": "Revisão de um comprovante do Google Wallet no Minhas Finanças no celular: Farmácia Bairro Exemplo, R$ 37,40 (dados fictícios).",
           "label": "Comprovante do Wallet",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/financas-leitor-receita-mobile.webp",
+          "alt": "Revisão no celular de uma transferência recebida, com o tipo Receita selecionado.",
+          "label": "Leitor de receita",
           "layout": "mobile"
         },
         {
