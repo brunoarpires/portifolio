@@ -224,7 +224,7 @@
         },
         {
           "src": "/projetos/financas-leitor-nota.webp",
-          "alt": "Leitor de nota fiscal (NFC-e) do Minhas Finanças, com a foto da nota e os dados conferidos (Supermercado Exemplo, dados fictícios).",
+          "alt": "Revisão de uma nota fiscal (NFC-e) no Minhas Finanças, com o título Foto da nota ou comprovante, o seletor Tipo do lançamento em Despesa e os dados conferidos (Supermercado Exemplo, R$ 87,63, dados fictícios).",
           "label": "Leitor de NFC-e",
           "layout": "desktop"
         },
@@ -236,13 +236,13 @@
         },
         {
           "src": "/projetos/financas-novo-lancamento.webp",
-          "alt": "Formulário de novo lançamento do Minhas Finanças, com valor, descrição e categoria (Padaria Pão Quente, dados fictícios).",
+          "alt": "Formulário de novo lançamento do Minhas Finanças, com o botão Ler nota ou comprovante, valor, descrição e categoria (Padaria Pão Quente, dados fictícios).",
           "label": "Novo lançamento",
           "layout": "desktop"
         },
         {
           "src": "/projetos/financas-comprovante.webp",
-          "alt": "Revisão de um comprovante do Google Wallet no Minhas Finanças: Farmácia Bairro Exemplo, R$ 37,40 (dados fictícios).",
+          "alt": "Revisão de um comprovante do Google Wallet no Minhas Finanças: título Foto da nota ou comprovante, seletor Tipo do lançamento em Despesa e Pago com Cartão de crédito. Farmácia Bairro Exemplo, R$ 37,40 (dados fictícios).",
           "label": "Comprovante do Wallet",
           "layout": "desktop"
         },
@@ -266,7 +266,7 @@
         },
         {
           "src": "/projetos/financas-planilha.webp",
-          "alt": "Importação de planilha no Minhas Finanças, com o mapeamento das colunas de um extrato de exemplo (dados fictícios).",
+          "alt": "Conferência da importação de planilha no Minhas Finanças, com o seletor de tipo (Receita ou Despesa) em cada linha de um extrato de exemplo (dados fictícios).",
           "label": "Importar planilha",
           "layout": "desktop"
         },
@@ -284,7 +284,7 @@
         },
         {
           "src": "/projetos/financas-leitor-nota-mobile.webp",
-          "alt": "Leitor de nota fiscal (NFC-e) do Minhas Finanças no celular, com a foto da nota e os dados conferidos (Supermercado Exemplo, dados fictícios).",
+          "alt": "Revisão no celular de uma nota fiscal (NFC-e) no Minhas Finanças, com o seletor Tipo do lançamento em Despesa e os dados conferidos (Supermercado Exemplo, R$ 87,63, dados fictícios).",
           "label": "Leitor de NFC-e",
           "layout": "mobile"
         },
@@ -296,13 +296,13 @@
         },
         {
           "src": "/projetos/financas-novo-lancamento-mobile.webp",
-          "alt": "Formulário de novo lançamento do Minhas Finanças no celular, com valor, descrição e categoria (Padaria Pão Quente, dados fictícios).",
+          "alt": "Formulário de novo lançamento do Minhas Finanças no celular, com o botão Ler nota ou comprovante, valor, descrição e categoria (Padaria Pão Quente, dados fictícios).",
           "label": "Novo lançamento",
           "layout": "mobile"
         },
         {
           "src": "/projetos/financas-comprovante-mobile.webp",
-          "alt": "Revisão de um comprovante do Google Wallet no Minhas Finanças no celular: Farmácia Bairro Exemplo, R$ 37,40 (dados fictícios).",
+          "alt": "Revisão no celular de um comprovante do Google Wallet no Minhas Finanças, com o seletor Tipo do lançamento em Despesa e o total R$ 37,40 (Farmácia Bairro Exemplo, dados fictícios).",
           "label": "Comprovante do Wallet",
           "layout": "mobile"
         },
@@ -326,7 +326,7 @@
         },
         {
           "src": "/projetos/financas-planilha-mobile.webp",
-          "alt": "Importação de planilha no Minhas Finanças no celular, com o mapeamento das colunas de um extrato de exemplo (dados fictícios).",
+          "alt": "Conferência da importação de planilha no Minhas Finanças no celular, com o seletor de tipo (Receita ou Despesa) em cada linha de um extrato de exemplo (dados fictícios).",
           "label": "Importar planilha",
           "layout": "mobile"
         }
