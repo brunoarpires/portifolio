@@ -108,7 +108,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
     <div
       role="region"
       aria-roledescription="carrossel"
-      aria-label={`Capturas de tela de ${title}`}
+      aria-label={`Capturas de tela de ${title}. Enter amplia a imagem.`}
       tabIndex={0}
       onKeyDown={(e) => {
         if (e.key === 'ArrowLeft') {
@@ -136,7 +136,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
       onPointerDown={(e) => e.stopPropagation()}
     >
       {hasBoth && (
-        <div className="relative flex items-center justify-center px-12 sm:px-14 pt-3 pb-2 bg-[#0a0a0a]">
+        <div className="flex items-center justify-center px-3 pt-3 pb-2 bg-[#0a0a0a]">
           <div
             role="group"
             aria-label="Ver capturas no computador ou no celular"
@@ -165,15 +165,6 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
               Celular
             </button>
           </div>
-          <button
-            type="button"
-            onClick={() => setLightboxOpen(true)}
-            aria-label="Ampliar captura"
-            className="absolute right-2 top-1/2 -translate-y-1/2 inline-flex items-center gap-1 min-h-11 px-2 rounded-full text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
-          >
-            <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
-            <span className="hidden sm:inline">Ampliar</span>
-          </button>
         </div>
       )}
 
@@ -243,10 +234,18 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
 
         {!isPhone && <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/55 to-transparent" />}
 
-        <div className="pointer-events-none absolute top-2 left-2 z-10 flex items-center gap-1.5 rounded-full bg-black/55 text-white px-2 py-1 border border-white/10 opacity-90 md:opacity-0 md:group-hover/slide:opacity-100 transition-opacity">
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            setLightboxOpen(true);
+          }}
+          aria-label="Ampliar captura"
+          className="absolute top-2 left-2 z-10 inline-flex items-center gap-1.5 rounded-full bg-black/55 text-white px-2 py-1 border border-white/10 opacity-90 md:opacity-0 md:group-hover/slide:opacity-100 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:opacity-100"
+        >
           <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
           <span className="text-[11px] font-medium">Ampliar</span>
-        </div>
+        </button>
 
         {count > 1 && (
           <>
