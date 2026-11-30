@@ -243,12 +243,10 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
 
         {!isPhone && <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/55 to-transparent" />}
 
-        {!isPhone && (
-          <div className="pointer-events-none absolute top-2 left-2 z-10 flex items-center gap-1.5 rounded-full bg-black/55 text-white px-2 py-1 border border-white/10 opacity-90 md:opacity-0 md:group-hover/slide:opacity-100 transition-opacity">
-            <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
-            <span className="text-[11px] font-medium">Ampliar</span>
-          </div>
-        )}
+        <div className="pointer-events-none absolute top-2 left-2 z-10 flex items-center gap-1.5 rounded-full bg-black/55 text-white px-2 py-1 border border-white/10 opacity-90 md:opacity-0 md:group-hover/slide:opacity-100 transition-opacity">
+          <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
+          <span className="text-[11px] font-medium">Ampliar</span>
+        </div>
 
         {count > 1 && (
           <>
