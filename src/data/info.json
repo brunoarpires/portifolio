@@ -337,12 +337,13 @@
       "title": "Planner Diário",
       "subcategory": "Pessoais",
       "type": "Projeto pessoal",
-      "description": "App para planejar o dia em família: tarefas, checklist (também de dias anteriores), rotinas que se repetem, pontuação e ranking do mês. No checklist, cada pessoa indica como foi a atividade ou por que não foi feita. Cada um tem o próprio login e escolhe quando o dia começa e termina. Dá para compartilhar tarefas — quem participa pode ajustar o que é comum —, receber lembretes no celular e sincronizar nos dois sentidos com o Google Agenda. Funciona no celular e no computador e instala na tela inicial como um aplicativo. Para carregar e gravar as atividades é preciso estar conectado.",
+      "description": "App para planejar o dia em família: tarefas, checklist (também de dias anteriores), rotinas que se repetem, pontuação e ranking do mês. No checklist, cada pessoa indica como foi a atividade ou por que não foi feita. Cada um tem o próprio login e escolhe quando o dia começa e termina. Dá para compartilhar tarefas — quem participa pode ajustar o que é comum —, receber lembretes no celular e sincronizar nos dois sentidos com o Google Agenda. Funciona no celular e no computador e instala na tela inicial como um aplicativo. Para carregar e gravar as atividades é preciso estar conectado. Quando o app ganha uma versão nova, aparece um aviso para atualizar com um toque, sem perder os dados.",
       "highlights": [
-        "PWA de planejamento diário em família (v1.3.2): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com back-end no Supabase (Auth, Postgres com RLS, Edge Functions em Deno e pg_cron).",
-        "Instalável pelo navegador (vite-plugin-pwa, atualização automática e Web Push). Não há modo 100% offline: é preciso login e rede para carregar e gravar.",
+        "PWA de planejamento diário em família (v1.4.0): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com back-end no Supabase (Auth, Postgres com RLS, Edge Functions em Deno e pg_cron).",
+        "Instalável pelo navegador (vite-plugin-pwa, aviso em Avisos para atualizar e Web Push). Não há modo 100% offline: é preciso login e rede para carregar e gravar.",
         "v1.2.0: motivos do checklist reclassificados (quando a atividade foi feita ou não) e pontuação reequilibrada.",
-        "v1.3.2: ao desconectar a Agenda, dá para remover só os eventos do Planner (com progresso e a sincronização pausada, para não recriar o que já saiu) ou só desconectar. Também dá para reconectar só para limpar o que tenha ficado."
+        "v1.3.2: ao desconectar a Agenda, dá para remover só os eventos do Planner (com progresso e a sincronização pausada, para não recriar o que já saiu) ou só desconectar. Também dá para reconectar só para limpar o que tenha ficado.",
+        "v1.4.0: quando sai uma versão nova, aparece um aviso em Avisos com o que mudou e o botão Atualizar agora. Depois de atualizar, o aviso some."
       ],
       "tags": [
         "React",
@@ -378,6 +379,12 @@
           "src": "/projetos/planner-avisos.webp",
           "alt": "Aba Avisos do Planner Diário, com um checklist de dia anterior ainda em aberto (dados fictícios).",
           "label": "Avisos",
+          "layout": "desktop"
+        },
+        {
+          "src": "/projetos/planner-aviso-atualizacao.webp",
+          "alt": "Aba Avisos do Planner Diário com o aviso de versão nova 1.4.1 e o botão Atualizar agora (Ana, dados fictícios).",
+          "label": "Atualizar o app",
           "layout": "desktop"
         },
         {
@@ -432,6 +439,12 @@
           "src": "/projetos/planner-avisos-mobile.webp",
           "alt": "Aba Avisos do Planner Diário no celular, com um checklist de dia anterior ainda em aberto (dados fictícios).",
           "label": "Avisos",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/planner-aviso-atualizacao-mobile.webp",
+          "alt": "Aba Avisos do Planner Diário no celular com o aviso de versão nova 1.4.1 e o botão Atualizar agora (Ana, dados fictícios).",
+          "label": "Atualizar o app",
           "layout": "mobile"
         },
         {
