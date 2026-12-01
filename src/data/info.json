@@ -339,10 +339,10 @@
       "type": "Projeto pessoal",
       "description": "App para planejar o dia em família: tarefas, checklist (também de dias anteriores), rotinas que se repetem, pontuação e ranking do mês. No checklist, cada pessoa indica como foi a atividade ou por que não foi feita. Cada um tem o próprio login e escolhe quando o dia começa e termina. Dá para compartilhar tarefas — quem participa pode ajustar o que é comum —, receber lembretes no celular e sincronizar nos dois sentidos com o Google Agenda. Funciona no celular e no computador e instala na tela inicial como um aplicativo. Para carregar e gravar as atividades é preciso estar conectado.",
       "highlights": [
-        "PWA de planejamento diário em família (v1.3.1): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com back-end no Supabase (Auth, Postgres com RLS, Edge Functions em Deno e pg_cron).",
+        "PWA de planejamento diário em família (v1.3.2): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com back-end no Supabase (Auth, Postgres com RLS, Edge Functions em Deno e pg_cron).",
         "Instalável pelo navegador (vite-plugin-pwa, atualização automática e Web Push). Não há modo 100% offline: é preciso login e rede para carregar e gravar.",
         "v1.2.0: motivos do checklist reclassificados (quando a atividade foi feita ou não) e pontuação reequilibrada.",
-        "v1.3.1: ao desconectar a Google Agenda, dá para remover só os eventos que o Planner criou, com barra de progresso, ou só desconectar."
+        "v1.3.2: ao desconectar a Agenda, dá para remover só os eventos do Planner (com progresso e a sincronização pausada, para não recriar o que já saiu) ou só desconectar. Também dá para reconectar só para limpar o que tenha ficado."
       ],
       "tags": [
         "React",
