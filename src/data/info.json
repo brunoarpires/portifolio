@@ -195,7 +195,7 @@
       "description": "App para organizar o dinheiro da casa: ver quanto entra e sai, o saldo de todo o período no Início, definir um orçamento por categoria e lançar gastos e receitas pelo botão +, a partir de notas e comprovantes — inclusive do Google Wallet, dos apps dos bancos e da via da maquininha — ou de uma planilha. Na aba Avisos, o app avisa quando sai uma versão nova (e se atualiza sem apagar seus dados), quando um orçamento chega perto do limite ou estoura, e quando há parcelas próximas. Funciona no celular e no computador, instala na tela inicial como um aplicativo e continua funcionando mesmo sem internet. Pode ficar só neste aparelho ou ser compartilhado com a família — e há também um perfil separado para a empresa.",
       "highlights": [
         "PWA de gestão financeira (v1.5.1): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com persistência local em Dexie (IndexedDB). No modo família/empresa, Auth, Postgres com RLS e Storage ficam no Supabase; as Functions /api/nfce e /api/ocr rodam na Vercel.",
-        "O botão + (Novo lançamento no computador) abre um menu com despesa, receita, foto do comprovante e planilha; no Início ficam só − Despesa e + Receita. Instalável pelo navegador (vite-plugin-pwa). Continua usável offline; no modo nuvem uma fila no Dexie sincroniza ao reconectar (offline-first). A aba Avisos avisa versão nova (Atualizar agora recarrega só o cache, sem apagar dados nem o login; version.json sem cache, service worker em prompt), orçamento perto do limite ou estourado, parcelas dos próximos 7 dias e mês ainda sem lançamentos.",
+        "O botão + (Novo lançamento no computador) abre um menu com despesa, receita, foto do comprovante e planilha — no Início não há mais botões grandes de inserção. Instalável pelo navegador (vite-plugin-pwa). Continua usável offline; no modo nuvem uma fila no Dexie sincroniza ao reconectar (offline-first). A aba Avisos avisa versão nova (Atualizar agora recarrega só o cache, sem apagar dados nem o login; version.json sem cache, service worker em prompt), orçamento perto do limite ou estourado, parcelas dos próximos 7 dias e mês ainda sem lançamentos.",
         "O leitor de foto (NFC-e, Google Wallet, comprovantes de banco e maquininha) também vale para receita: aberto em + Receita o tipo não vira despesa; Pix e TED recebidos e a via do estabelecimento entram como receita. Na revisão dá para trocar Receita e Despesa; as categorias e o rótulo da conta (Recebido em / Pago com) acompanham."
       ],
       "tags": [
@@ -212,7 +212,7 @@
       "gallery": [
         {
           "src": "/projetos/financas-inicio.webp",
-          "alt": "Tela inicial do Minhas Finanças com o saldo total, o saldo do mês, os botões − Despesa e + Receita e o menu lateral com Novo lançamento (dados fictícios).",
+          "alt": "Tela inicial do Minhas Finanças com o saldo total, o saldo do mês e o menu lateral com Novo lançamento; despesa e receita entram só pelo botão + (dados fictícios).",
           "label": "Início",
           "layout": "desktop"
         },
@@ -290,7 +290,7 @@
         },
         {
           "src": "/projetos/financas-inicio-mobile.webp",
-          "alt": "Tela inicial do Minhas Finanças no celular, com o saldo total, o saldo do mês, os botões − Despesa e + Receita e o botão + (dados fictícios).",
+          "alt": "Tela inicial do Minhas Finanças no celular, com o saldo total, o saldo do mês e o botão +; despesa e receita entram só por ele (dados fictícios).",
           "label": "Início",
           "layout": "mobile"
         },
