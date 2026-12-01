@@ -236,7 +236,7 @@
         },
         {
           "src": "/projetos/financas-orcamento.webp",
-          "alt": "Tela de orçamento mensal por categoria do Minhas Finanças, com barras de progresso (dados fictícios).",
+          "alt": "Tela de orçamento mensal por categoria do Minhas Finanças, com limites e gastos do mês (dados fictícios).",
           "label": "Orçamento",
           "layout": "desktop"
         },
@@ -314,7 +314,7 @@
         },
         {
           "src": "/projetos/financas-orcamento-mobile.webp",
-          "alt": "Tela de orçamento mensal por categoria do Minhas Finanças no celular, com barras de progresso (dados fictícios).",
+          "alt": "Tela de orçamento mensal por categoria do Minhas Finanças no celular, com limites e gastos do mês (dados fictícios).",
           "label": "Orçamento",
           "layout": "mobile"
         },
