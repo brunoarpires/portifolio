@@ -381,13 +381,14 @@
       "type": "Projeto pessoal",
       "description": "App para planejar o dia em família: tarefas, checklist (também de dias anteriores), rotinas que se repetem, pontuação e ranking do mês. No checklist, cada pessoa indica como foi a atividade ou por que não foi feita. Cada um tem o próprio login e escolhe quando o dia começa e termina. Dá para compartilhar tarefas — quem participa pode ajustar o que é comum —, receber lembretes no celular e sincronizar nos dois sentidos com o Google Agenda. Funciona no celular e no computador e instala na tela inicial como um aplicativo. Para carregar e gravar as atividades é preciso estar conectado. Quando o app ganha uma versão nova, aparece um aviso para atualizar com um toque, sem perder os dados.",
       "highlights": [
-        "PWA de planejamento diário em família (v1.5.1): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com back-end no Supabase (Auth, Postgres com RLS, Edge Functions em Deno e pg_cron).",
+        "PWA de planejamento diário em família (v1.5.2): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com back-end no Supabase (Auth, Postgres com RLS, Edge Functions em Deno e pg_cron).",
         "Instalável pelo navegador (vite-plugin-pwa, aviso em Avisos para atualizar e Web Push). Não há modo 100% offline: é preciso login e rede para carregar e gravar.",
         "v1.2.0: motivos do checklist reclassificados (quando a atividade foi feita ou não) e pontuação reequilibrada.",
         "v1.3.2: ao desconectar a Agenda, dá para remover só os eventos do Planner (com progresso e a sincronização pausada, para não recriar o que já saiu) ou só desconectar. Também dá para reconectar só para limpar o que tenha ficado.",
         "v1.4.0: quando sai uma versão nova, aparece um aviso em Avisos com o que mudou e o botão Atualizar agora. Depois de atualizar, o aviso some.",
         "v1.5.0: na criação de atividade o lembrete padrão é Celular e a opção Ambos saiu do seletor (ficam Celular, Email e Nenhum).",
-        "v1.5.1: correção das notificações no celular — a inscrição push é renovada se o servidor a tiver recusado, com log do resultado de cada envio."
+        "v1.5.1: correção das notificações no celular — a inscrição push é renovada se o servidor a tiver recusado, com log do resultado de cada envio.",
+        "v1.5.2: administradores podem configurar por quanto tempo a notificação espera quando o celular está sem internet (padrão: 15 min)."
       ],
       "tags": [
         "React",
