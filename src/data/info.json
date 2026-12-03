@@ -194,9 +194,15 @@
       "type": "Projeto pessoal",
       "description": "App para organizar o dinheiro da casa: ver quanto entra e sai, o saldo de todo o período no Início, definir um orçamento por categoria e lançar gastos e receitas pelo botão +, a partir de notas e comprovantes — inclusive do Google Wallet, dos apps dos bancos e da via da maquininha — ou de uma planilha. Na aba Avisos, o app avisa quando sai uma versão nova (e se atualiza sem apagar seus dados), quando um orçamento chega perto do limite ou estoura, e quando há parcelas próximas. Funciona no celular e no computador, instala na tela inicial como um aplicativo e continua funcionando mesmo sem internet. Pode ficar só neste aparelho ou ser compartilhado com a família — e há também um perfil separado para a empresa.",
       "highlights": [
-        "PWA de gestão financeira (v1.5.1): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com persistência local em Dexie (IndexedDB). No modo família/empresa, Auth, Postgres com RLS e Storage ficam no Supabase; as Functions /api/nfce e /api/ocr rodam na Vercel.",
-        "O botão + (Novo lançamento no computador) abre um menu com despesa, receita, foto do comprovante e planilha — no Início não há mais botões grandes de inserção. Instalável pelo navegador (vite-plugin-pwa). Continua usável offline; no modo nuvem uma fila no Dexie sincroniza ao reconectar (offline-first). A aba Avisos avisa versão nova (Atualizar agora recarrega só o cache, sem apagar dados nem o login; version.json sem cache, service worker em prompt), orçamento perto do limite ou estourado, parcelas dos próximos 7 dias e mês ainda sem lançamentos.",
-        "O leitor de foto (NFC-e, Google Wallet, comprovantes de banco e maquininha) também vale para receita: aberto em + Receita o tipo não vira despesa; Pix e TED recebidos e a via do estabelecimento entram como receita. Na revisão dá para trocar Receita e Despesa; as categorias e o rótulo da conta (Recebido em / Pago com) acompanham."
+        "PWA de gestão financeira (v1.5.2): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com persistência local em Dexie (IndexedDB). No modo família/empresa, Auth, Postgres com RLS e Storage ficam no Supabase; as Functions /api/nfce e /api/ocr rodam na Vercel.",
+        "Instalável pelo navegador (vite-plugin-pwa). Continua usável offline; no modo nuvem uma fila no Dexie sincroniza ao reconectar (offline-first).",
+        "v1.1.0: forma de pagamento Pix (com comprovante de Pix Cobrança) e conta VR - Ticket com titular e saldo no Início.",
+        "v1.2.0: card de saldo total no Início — receitas menos despesas de todo o período, acima do mês.",
+        "v1.3.0: leitor de comprovantes do Google Wallet, dos apps dos bancos e da via da maquininha.",
+        "v1.4.0: o leitor também funciona nas receitas; na revisão dá para trocar Receita e Despesa.",
+        "v1.5.0: aba Avisos na navegação, com aviso de versão nova e alertas de orçamento e parcelas.",
+        "v1.5.1: o botão + abre um menu (despesa, receita, foto e planilha); Avisos fica ao lado de Ajustes.",
+        "v1.5.2: no Início, despesa e receita entram só pelo botão + — saem os botões grandes."
       ],
       "tags": [
         "React",
