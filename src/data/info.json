@@ -523,6 +523,89 @@
           "layout": "mobile"
         }
       ]
+    },
+    {
+      "id": 3,
+      "title": "Papi Soluções",
+      "subcategory": "Pessoais",
+      "type": "Projeto pessoal",
+      "description": "Site institucional da Papi Soluções, empresa de impressão 3D que cria produtos personalizados e utilitários para casa, eventos e negócios. O site apresenta as categorias de produtos (utilidades para casa, peças sob medida, produtos para festas e linha corporativa), os diferenciais da marca, o processo de atendimento e os canais de contato. Layout moderno e responsivo, com seções destacando a versatilidade da empresa em criar desde itens práticos do dia a dia até brindes e materiais corporativos personalizados.",
+      "highlights": [
+        "Site institucional em Next.js 16 com React 19, TypeScript 5 e Tailwind CSS 4, hospedado na Vercel com domínio próprio.",
+        "Layout responsivo com seções para produtos, diferenciais, processo de trabalho e contato via WhatsApp e Instagram.",
+        "Apresenta quatro categorias principais: utilidades para casa, peças sob medida, produtos para festas e linha corporativa."
+      ],
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "Vercel"
+      ],
+      "link": "https://papisolucoes.com.br",
+      "image": "/projetos/papi-inicio.webp",
+      "gallery": [
+        {
+          "src": "/projetos/papi-inicio.webp",
+          "alt": "Página inicial do site da Papi Soluções com destaque para o título 'Soluções que unem beleza, personalidade e propósito' e a apresentação da empresa de impressão 3D.",
+          "label": "Início",
+          "layout": "desktop"
+        },
+        {
+          "src": "/projetos/papi-produtos.webp",
+          "alt": "Seção de produtos do site da Papi Soluções destacando presentes personalizados e produtos com função e estilo.",
+          "label": "Produtos",
+          "layout": "desktop"
+        },
+        {
+          "src": "/projetos/papi-categorias.webp",
+          "alt": "Categorias de produtos da Papi Soluções: utilidades para casa, peças sob medida, produtos para festas e linha corporativa.",
+          "label": "Categorias",
+          "layout": "desktop"
+        },
+        {
+          "src": "/projetos/papi-diferenciais.webp",
+          "alt": "Diferenciais da Papi Soluções: design autoral, produção personalizada, atendimento focado no detalhe e projetos que unem utilidade e identidade.",
+          "label": "Diferenciais",
+          "layout": "desktop"
+        },
+        {
+          "src": "/projetos/papi-processo.webp",
+          "alt": "Processo de trabalho da Papi Soluções: entendimento da ideia, criação da solução, ajustes e produção, entrega do resultado.",
+          "label": "Processo",
+          "layout": "desktop"
+        },
+        {
+          "src": "/projetos/papi-inicio-mobile.webp",
+          "alt": "Página inicial do site da Papi Soluções no celular com o título principal e a apresentação da empresa.",
+          "label": "Início",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/papi-produtos-mobile.webp",
+          "alt": "Seção de produtos no celular destacando presentes personalizados e produtos com função e estilo.",
+          "label": "Produtos",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/papi-categorias-mobile.webp",
+          "alt": "Categorias de produtos no celular: utilidades para casa, peças sob medida, produtos para festas e linha corporativa.",
+          "label": "Categorias",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/papi-diferenciais-mobile.webp",
+          "alt": "Diferenciais da empresa no celular: design autoral, produção personalizada, atendimento e projetos únicos.",
+          "label": "Diferenciais",
+          "layout": "mobile"
+        },
+        {
+          "src": "/projetos/papi-processo-mobile.webp",
+          "alt": "Processo de trabalho no celular: entendimento, criação, ajustes e entrega do resultado final.",
+          "label": "Processo",
+          "layout": "mobile"
+        }
+      ]
     }
   ]
 }
