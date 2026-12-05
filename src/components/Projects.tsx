@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, useMemo, useState } from 'react';
-import { FolderGit2, Github, ChevronDown } from 'lucide-react';
+import { FolderGit2, Github, ChevronDown, ExternalLink } from 'lucide-react';
 import type { Project, ProjectSubcategory } from '@/types/portfolio';
 import { ProjectCarousel } from '@/components/ProjectCarousel';
 import { ProjectCardsCarousel } from '@/components/ProjectCardsCarousel';
@@ -57,6 +57,8 @@ function organizeSubcategories(projects: Project[], catalog: ProjectSubcategory[
 }
 
 function ProjectCard({ project }: { project: Project }) {
+  const isGitHubLink = project.link.includes('github.com');
+  
   return (
     <article className="group relative bg-[#0a0a0a] border border-slate-800 rounded-2xl overflow-hidden hover:border-sky-500/50 transition-all duration-300 shadow-xl flex flex-col h-full w-full">
       <ProjectCarousel
@@ -98,14 +100,16 @@ function ProjectCard({ project }: { project: Project }) {
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <a
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-sky-500 hover:text-sky-400 transition-colors"
-            >
-              <Github className="w-4 h-4 shrink-0" /> Documentação completa no GitHub
-            </a>
+            {isGitHubLink && (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-sky-500 hover:text-sky-400 transition-colors"
+              >
+                <Github className="w-4 h-4 shrink-0" /> Documentação completa no GitHub
+              </a>
+            )}
           </details>
         )}
 
@@ -123,7 +127,15 @@ function ProjectCard({ project }: { project: Project }) {
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-sm font-medium text-sky-500 hover:text-sky-400 transition-colors"
         >
-          <Github className="w-4 h-4" /> Ver no GitHub
+          {isGitHubLink ? (
+            <>
+              <Github className="w-4 h-4" /> Ver no GitHub
+            </>
+          ) : (
+            <>
+              <ExternalLink className="w-4 h-4" /> Acessar site
+            </>
+          )}
         </a>
       </div>
     </article>
