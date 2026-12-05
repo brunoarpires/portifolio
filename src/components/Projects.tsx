@@ -92,10 +92,12 @@ function ProjectCard({ project }: { project: Project }) {
               Detalhes técnicos
               <ChevronDown className="w-4 h-4 shrink-0 transition-transform duration-200 group-open/detalhes:rotate-180" />
             </summary>
-            <p className="mt-3 text-sm text-slate-400 leading-relaxed">
-              {PWA_NOTA}
-            </p>
-            <ul className="mt-3 space-y-2.5 text-sm text-slate-400 leading-relaxed list-disc pl-4 break-words">
+            {project.isPwa && (
+              <p className="mt-3 text-sm text-slate-400 leading-relaxed">
+                {PWA_NOTA}
+              </p>
+            )}
+            <ul className={`${project.isPwa ? 'mt-3' : 'mt-3'} space-y-2.5 text-sm text-slate-400 leading-relaxed list-disc pl-4 break-words`}>
               {project.highlights.map((item) => (
                 <li key={item}>{item}</li>
               ))}
