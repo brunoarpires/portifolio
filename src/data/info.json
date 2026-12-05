@@ -192,6 +192,7 @@
       "title": "Minhas Finanças",
       "subcategory": "Pessoais",
       "type": "Projeto pessoal",
+      "isPwa": true,
       "description": "App para organizar o dinheiro da casa: ver quanto entra e sai, o saldo de todo o período no Início, definir um orçamento por categoria e lançar gastos e receitas pelo botão +, a partir de notas e comprovantes — inclusive do Google Wallet, dos apps dos bancos e da via da maquininha — ou de uma planilha. Na aba Avisos, o app avisa quando sai uma versão nova (e se atualiza sem apagar seus dados), quando um orçamento chega perto do limite ou estoura, e quando há parcelas próximas. Funciona no celular e no computador, instala na tela inicial como um aplicativo e continua funcionando mesmo sem internet. Pode ficar só neste aparelho ou ser compartilhado com a família — e há também um perfil separado para a empresa.",
       "highlights": [
         "PWA de gestão financeira (v1.5.2): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com persistência local em Dexie (IndexedDB). No modo família/empresa, Auth, Postgres com RLS e Storage ficam no Supabase; as Functions /api/nfce e /api/ocr rodam na Vercel.",
@@ -379,6 +380,7 @@
       "title": "Planner Diário",
       "subcategory": "Pessoais",
       "type": "Projeto pessoal",
+      "isPwa": true,
       "description": "App para planejar o dia em família: tarefas, checklist (também de dias anteriores), rotinas que se repetem, pontuação e ranking do mês. No checklist, cada pessoa indica como foi a atividade ou por que não foi feita. Cada um tem o próprio login e escolhe quando o dia começa e termina. Dá para compartilhar tarefas — quem participa pode ajustar o que é comum —, receber lembretes no celular e sincronizar nos dois sentidos com o Google Agenda. Funciona no celular e no computador e instala na tela inicial como um aplicativo. Para carregar e gravar as atividades é preciso estar conectado. Quando o app ganha uma versão nova, aparece um aviso para atualizar com um toque, sem perder os dados.",
       "highlights": [
         "PWA de planejamento diário em família (v1.5.2): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com back-end no Supabase (Auth, Postgres com RLS, Edge Functions em Deno e pg_cron).",
@@ -529,11 +531,11 @@
       "title": "Papi Soluções",
       "subcategory": "Pessoais",
       "type": "Projeto pessoal",
-      "description": "Site institucional da Papi Soluções, empresa de impressão 3D que cria produtos personalizados e utilitários para casa, eventos e negócios. O site apresenta as categorias de produtos (utilidades para casa, peças sob medida, produtos para festas e linha corporativa), os diferenciais da marca, o processo de atendimento e os canais de contato. Layout moderno e responsivo, com seções destacando a versatilidade da empresa em criar desde itens práticos do dia a dia até brindes e materiais corporativos personalizados.",
+      "description": "Site da empresa de impressão 3D Papi Soluções, que cria produtos personalizados para casa, festas e negócios. O site apresenta as categorias de produtos, os diferenciais da marca e o processo de atendimento.",
       "highlights": [
-        "Site institucional em Next.js 16 com React 19, TypeScript 5 e Tailwind CSS 4, hospedado na Vercel com domínio próprio.",
-        "Layout responsivo com seções para produtos, diferenciais, processo de trabalho e contato via WhatsApp e Instagram.",
-        "Apresenta quatro categorias principais: utilidades para casa, peças sob medida, produtos para festas e linha corporativa."
+        "Next.js 16 com React 19, TypeScript 5 e Tailwind CSS 4.",
+        "Layout responsivo com seções para produtos, diferenciais e processo de trabalho.",
+        "Quatro categorias: utilidades para casa, peças sob medida, produtos para festas e linha corporativa."
       ],
       "tags": [
         "Next.js",

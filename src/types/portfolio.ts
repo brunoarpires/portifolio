@@ -64,6 +64,8 @@ export interface Project {
   link: string;
   image: string;
   gallery?: ProjectImage[];
+  /** Se true, mostra a nota explicativa sobre PWA nos Detalhes técnicos. */
+  isPwa?: boolean;
 }
 
 export interface PortfolioData {
