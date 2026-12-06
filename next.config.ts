@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // www.brunopires.dev.br → https://brunopires.dev.br, mantendo o caminho
         source: "/:path*",
         has: [{ type: "host", value: "www.brunopires.dev.br" }],
         destination: "https://brunopires.dev.br/:path*",
