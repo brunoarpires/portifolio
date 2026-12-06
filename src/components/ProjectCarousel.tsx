@@ -46,6 +46,8 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
   useEffect(() => {
     if (!hasBoth) return;
     if (window.matchMedia('(max-width: 767px)').matches) {
+      // Depois da hidratação, alinha o layout ao viewport; o HTML do servidor permanece o mesmo.
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- troca só após o paint inicial
       setLayout('mobile');
     }
   }, [hasBoth]);
@@ -53,7 +55,8 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
   const activeSlides = layout === 'mobile' && hasMobile ? mobileSlides : hasDesktop ? desktopSlides : mobileSlides;
   const count = activeSlides.length;
   const isPhone = layout === 'mobile' && hasMobile;
-  const current = activeSlides[index] ?? activeSlides[0];
+  const safeIndex = count === 0 ? 0 : index >= count ? 0 : index;
+  const current = activeSlides[safeIndex] ?? activeSlides[0];
 
   const goTo = useCallback(
     (next: number) => {
@@ -62,12 +65,8 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
     },
     [count],
   );
-  const prev = useCallback(() => goTo(index - 1), [goTo, index]);
-  const next = useCallback(() => goTo(index + 1), [goTo, index]);
-
-  useEffect(() => {
-    if (index >= count) setIndex(0);
-  }, [count, index]);
+  const prev = useCallback(() => goTo(safeIndex - 1), [goTo, safeIndex]);
+  const next = useCallback(() => goTo(safeIndex + 1), [goTo, safeIndex]);
 
   const changeLayout = (nextLayout: ProjectImageLayout) => {
     if (nextLayout === layout) return;
@@ -197,9 +196,9 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
             aria-label={`${i + 1} de ${count}${slide.label ? `: ${slide.label}` : ''}${
               isPhone ? ' (celular)' : hasBoth ? ' (computador)' : ''
             }`}
-            aria-hidden={i !== index}
+            aria-hidden={i !== safeIndex}
             className={`absolute inset-0 transition-opacity duration-300 motion-reduce:transition-none ${
-              i === index ? 'opacity-100' : 'opacity-0 pointer-events-none'
+              i === safeIndex ? 'opacity-100' : 'opacity-0 pointer-events-none'
             }`}
           >
             {isPhone ? (
@@ -208,7 +207,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
                   <div className="relative h-full w-full overflow-hidden rounded-[1.15rem] md:rounded-[1.35rem]">
                     <Image
                       src={slide.src}
-                      alt={i === index ? slide.alt : ''}
+                      alt={i === safeIndex ? slide.alt : ''}
                       fill
                       className="object-cover object-top"
                       sizes="(max-width: 768px) 55vw, 22vw"
@@ -221,7 +220,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
             ) : (
               <Image
                 src={slide.src}
-                alt={i === index ? slide.alt : ''}
+                alt={i === safeIndex ? slide.alt : ''}
                 fill
                 className="object-cover object-top"
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -280,7 +279,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
           {current.label && (
             <p className="text-[11px] font-medium text-white/95 bg-black/45 px-2 py-0.5 rounded-md" aria-live="polite">
               {current.label}
-              <span className="sr-only">{` (${index + 1} de ${count})`}</span>
+              <span className="sr-only">{` (${safeIndex + 1} de ${count})`}</span>
             </p>
           )}
           <div className="flex items-center gap-1.5 pointer-events-auto" role="tablist" aria-label="Escolher captura">
@@ -289,12 +288,12 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
                 key={slide.src}
                 type="button"
                 role="tab"
-                aria-selected={i === index}
+                aria-selected={i === safeIndex}
                 aria-label={`Ir para ${slide.label ?? `imagem ${i + 1}`}`}
                 aria-controls={`${baseId}-slide-${i}`}
                 onClick={() => goTo(i)}
                 className={`h-2 rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 ${
-                  i === index ? 'w-5 bg-sky-400' : 'w-2 bg-white/50 hover:bg-white/80'
+                  i === safeIndex ? 'w-5 bg-sky-400' : 'w-2 bg-white/50 hover:bg-white/80'
                 }`}
               />
             ))}
@@ -306,7 +305,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
         <ImageLightbox
           title={title}
           slides={activeSlides}
-          index={index}
+          index={safeIndex}
           onIndexChange={setIndex}
           onClose={() => setLightboxOpen(false)}
         />

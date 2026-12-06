@@ -27,9 +27,11 @@ export function ImageLightbox({ title, slides, index, onIndexChange, onClose }: 
   const indexRef = useRef(index);
   const onCloseRef = useRef(onClose);
   const onIndexChangeRef = useRef(onIndexChange);
-  indexRef.current = index;
-  onCloseRef.current = onClose;
-  onIndexChangeRef.current = onIndexChange;
+  useEffect(() => {
+    indexRef.current = index;
+    onCloseRef.current = onClose;
+    onIndexChangeRef.current = onIndexChange;
+  });
 
   const count = slides.length;
   const current = slides[index];

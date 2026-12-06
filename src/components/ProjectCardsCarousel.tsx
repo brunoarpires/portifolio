@@ -54,18 +54,23 @@ export function ProjectCardsCarousel({ resetKey, children }: ProjectCardsCarouse
   const scrollerRef = useRef<HTMLDivElement>(null);
   const items = Children.toArray(children);
   const total = items.length;
+  const totalRef = useRef(total);
   const [page, setPage] = useState(0);
   const [pageCount, setPageCount] = useState(1);
   const metricsRef = useRef<Metrics>({ visible: 1, pageCount: 1 });
 
+  useEffect(() => {
+    totalRef.current = total;
+  });
+
   const measure = useCallback(() => {
     const scroller = scrollerRef.current;
     if (!scroller) return;
-    const metrics = readMetrics(scroller, total);
+    const metrics = readMetrics(scroller, totalRef.current);
     metricsRef.current = metrics;
     setPageCount(metrics.pageCount);
     setPage((current) => Math.min(current, metrics.pageCount - 1));
-  }, [total]);
+  }, []);
 
   useEffect(() => {
     const scroller = scrollerRef.current;
