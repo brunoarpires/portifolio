@@ -195,7 +195,7 @@
       "isPwa": true,
       "description": "App para organizar o dinheiro da casa: ver quanto entra e sai, o saldo de todo o período no Início, definir um orçamento por categoria e lançar gastos e receitas pelo botão +, a partir de notas e comprovantes em foto ou PDF — inclusive do Google Wallet, dos apps dos bancos e da via da maquininha — ou de uma planilha. Na aba Avisos, o app avisa quando sai uma versão nova (e se atualiza sem apagar seus dados), quando um orçamento chega perto do limite ou estoura, e quando há parcelas próximas. Funciona no celular e no computador, instala na tela inicial como um aplicativo e continua funcionando mesmo sem internet. Pode ficar só neste aparelho ou ser compartilhado com a família — e há também um perfil separado para a empresa.",
       "highlights": [
-        "PWA de gestão financeira (v1.6.1): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com persistência local em Dexie (IndexedDB). No modo família/empresa, Auth, Postgres com RLS e Storage ficam no Supabase; as Functions /api/nfce e /api/ocr rodam na Vercel.",
+        "PWA de gestão financeira (v1.6.2): React 19, TypeScript 6, Vite 8 e Tailwind CSS 3.4, com persistência local em Dexie (IndexedDB). No modo família/empresa, Auth, Postgres com RLS e Storage ficam no Supabase; as Functions /api/nfce e /api/ocr rodam na Vercel.",
         "Instalável pelo navegador (vite-plugin-pwa). Continua usável offline; no modo nuvem uma fila no Dexie sincroniza ao reconectar (offline-first).",
         "v1.1.0: forma de pagamento Pix (com comprovante de Pix Cobrança) e conta VR - Ticket com titular e saldo no Início.",
         "v1.2.0: card de saldo total no Início — receitas menos despesas de todo o período, acima do mês.",
@@ -205,7 +205,8 @@
         "v1.5.1: o botão + abre um menu (despesa, receita, foto e planilha); Avisos fica ao lado de Ajustes.",
         "v1.5.2: no Início, despesa e receita entram só pelo botão + — saem os botões grandes.",
         "v1.6.0: o leitor aceita comprovante em PDF além de foto.",
-        "v1.6.1: leitura de foto de celular melhorada (QR Code, recorte do cupom, aviso na revisão) e PDF de comprovante consertado."
+        "v1.6.1: leitura de foto de celular melhorada (QR Code, recorte do cupom, aviso na revisão) e PDF de comprovante consertado.",
+        "v1.6.2: aviso de atualização na aba Avisos igual ao do Planner Diário."
       ],
       "tags": [
         "React",
