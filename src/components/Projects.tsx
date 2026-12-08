@@ -102,16 +102,6 @@ function ProjectCard({ project }: { project: Project }) {
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            {isGitHubLink && (
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-sky-500 hover:text-sky-400 transition-colors"
-              >
-                <Github className="w-4 h-4 shrink-0" /> Documentação completa no GitHub
-              </a>
-            )}
           </details>
         )}
 
@@ -131,7 +121,7 @@ function ProjectCard({ project }: { project: Project }) {
         >
           {isGitHubLink ? (
             <>
-              <Github className="w-4 h-4" /> Ver no GitHub
+              <Github className="w-4 h-4 shrink-0" /> Ver no GitHub (documentação completa)
             </>
           ) : (
             <>
