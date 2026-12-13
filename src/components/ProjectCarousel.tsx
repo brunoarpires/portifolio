@@ -169,7 +169,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
 
       <div
         className={`group/slide relative w-full bg-slate-900/80 overflow-hidden cursor-zoom-in touch-pan-y ${
-          isPhone ? 'aspect-[3/4] md:aspect-[3/2]' : 'aspect-[3/2]'
+          isPhone ? 'aspect-[3/5] md:aspect-[4/5]' : 'aspect-[3/2]'
         }`}
         onPointerDown={(e) => {
           e.stopPropagation();
@@ -202,7 +202,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
             }`}
           >
             {isPhone ? (
-              <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-b from-slate-900 to-black px-3 pt-3 pb-10 md:py-4 md:pb-10">
+              <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-b from-slate-900 to-black px-3 pt-11 pb-10 md:pt-11 md:pb-10">
                 <div className="relative h-full aspect-[390/844] rounded-[1.35rem] md:rounded-[1.6rem] bg-black p-[3px] shadow-[0_10px_30px_rgba(0,0,0,0.55)] ring-1 ring-white/15">
                   <div className="relative h-full w-full overflow-hidden rounded-[1.15rem] md:rounded-[1.35rem]">
                     <Image
@@ -210,7 +210,7 @@ export function ProjectCarousel({ title, slides }: ProjectCarouselProps) {
                       alt={i === safeIndex ? slide.alt : ''}
                       fill
                       className="object-cover object-top"
-                      sizes="(max-width: 768px) 55vw, 22vw"
+                      sizes="(max-width: 768px) 60vw, 20vw"
                       quality={75}
                       priority={i === 0}
                     />
